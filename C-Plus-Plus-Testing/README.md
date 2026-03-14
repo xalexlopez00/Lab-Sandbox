@@ -1,2 +1,2 @@
-# Carpeta de C-Plus-Plus-Testing 
+# Carpeta de C++-Testing 
 Pruebas y experimentos de xalexlopez00.
